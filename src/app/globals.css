@@ -168,10 +168,10 @@ body::-webkit-scrollbar-thumb {
     inset: 0;
     z-index: -1;
     background:
-      linear-gradient(rgba(120, 255, 160, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(120, 255, 160, 0.05) 1px, transparent 1px);
+      linear-gradient(rgba(120, 255, 160, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120, 255, 160, 0.08) 1px, transparent 1px);
     background-size: 42px 42px;
-    opacity: 0.45;
+    opacity: 0.58;
     pointer-events: none;
   }
 
