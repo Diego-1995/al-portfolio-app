@@ -6,6 +6,7 @@ import { Brand } from "@/components/automa/brand";
 import { BusinessFooter } from "@/components/automa/business-footer";
 import { ConsultingCta } from "@/components/automa/consulting-cta";
 import { ServiceDashboard } from "@/components/automa/service-dashboard";
+import { cn } from "@/lib/utils";
 
 type HeroPanelProps = {
   service: AutomaService | null;
@@ -13,6 +14,8 @@ type HeroPanelProps = {
 
 export function HeroPanel({ service }: HeroPanelProps) {
   const isHome = service === null;
+  const shouldFillPanel =
+    service?.id === "attrezzature-jigs" || service?.id === "impianti-speciali";
 
   return (
     <section className="relative flex min-h-screen flex-col overflow-hidden px-5 py-4 md:px-8 md:py-5">
@@ -44,7 +47,10 @@ export function HeroPanel({ service }: HeroPanelProps) {
               fill
               priority
               unoptimized
-              className="object-contain object-center opacity-35 mix-blend-screen"
+              className={cn(
+                "object-center opacity-35 mix-blend-screen",
+                shouldFillPanel ? "object-cover" : "object-contain",
+              )}
             />
           </div>
         )}

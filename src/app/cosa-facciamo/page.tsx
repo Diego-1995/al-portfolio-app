@@ -17,7 +17,7 @@ const workflowSteps = [
   {
     title: "Studio di Fattibilita",
     description:
-      "Analisi preliminare, calcoli strutturali e valutazione delle soluzioni cinematiche per garantire la riuscita del progetto.",
+      "Analisi preliminare e valutazione delle soluzioni per garantire la riuscita del progetto.",
   },
   {
     title: "Progettazione e Modellazione 3D",
@@ -30,7 +30,7 @@ const workflowSteps = [
       "Redazione di disegni costruttivi bidimensionali di dettaglio con tolleranze geometriche e dimensionali precise.",
   },
   {
-    title: "Distinta Base (BOM)",
+    title: "Distinta Base (---)",
     description:
       "Creazione di distinte componenti accurate per ottimizzare gli acquisti e la gestione della produzione.",
   },
@@ -99,17 +99,6 @@ export default function CosaFacciamoPage() {
           </div>
 
           <div className="grid gap-5">
-            <div className="overflow-hidden rounded-3xl border border-primary/25 bg-[#122018]/60 p-3 shadow-[0_0_24px_rgba(95,255,140,0.16)]">
-              <Image
-                src="/background-cosa-facciamo.jpg"
-                alt="Progettazione meccanica AUTOMA"
-                width={1024}
-                height={256}
-                priority
-                unoptimized
-                className="h-auto w-full rounded-2xl object-contain opacity-85 mix-blend-screen"
-              />
-            </div>
 
             <div className="rounded-3xl border border-primary/25 bg-[#122018]/60 p-5 shadow-[0_0_24px_rgba(95,255,140,0.16)]">
               <p className="text-xs uppercase tracking-[0.22em] text-primary">

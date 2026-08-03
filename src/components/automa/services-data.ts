@@ -5,14 +5,13 @@ import type { AutomaService } from "@/components/automa/types";
 export const services: AutomaService[] = [
   {
     id: "attrezzature-jigs",
-    title: "Attrezzature & Jigs",
+    title: "Attrezzature e componenti",
     eyebrow: "Precisione produttiva",
     description:
-      "Progettazione di orcini di bloccaggio e appoggio di alta precisione per linee produttive.",
-    dashboardTitle: "Progettazione su Misura: Dall'Idea all'Automazione",
+      "Progettazione di attrezzature e componenti speciali",
+    dashboardTitle: "Progettazione su misura: dall’idea allo sviluppo.",
     dashboardDescription: [
-      "Realizziamo attrezzature meccaniche speciali e macchinari personalizzati progettati interamente sulle specifiche necessita del cliente.",
-      "Partendo dalle vostre esigenze di produzione, sviluppiamo soluzioni dedicate chiavi in mano: dallo studio di fattibilita al modello 3D fino alla messa in servizio, garantendo massima precisione, innovazione e affidabilita ottimizzata per i vostri processi industriali.",
+      "Sviluppiamo particolari meccanici e attrezzature dedicate basandoci sulle specifiche del cliente. Partendo dalle vostre esigenze, trasformiamo ogni idea in una soluzione.",
     ],
     backgroundImage: "/attrezzature-background.png",
     highlights: [
@@ -25,15 +24,14 @@ export const services: AutomaService[] = [
   },
   {
     id: "impianti-speciali",
-    title: "Impianti Speciali",
+    title: "Impianti speciali",
     eyebrow: "Automazione su misura",
     description:
-      "Sviluppo di macchine, sistemi e automazioni dedicate a esigenze produttive specifiche.",
-    dashboardTitle: "Impianti Speciali: Soluzioni Uniche per Sfide Complesse",
+      "Progettazione di macchinari e sistemi automatici su misura.",
+    dashboardTitle: "Impianti speciali su misura per sfide complesse",
     dashboardDescription: [
-      "Progettiamo e sviluppiamo impianti industriali speciali su misura, ingegnerizzati per rispondere a specifiche tecniche uniche e non standard.",
-      "Dall'analisi preliminare alla configurazione finale, trasformiamo le vostre necessita operative in sistemi completi e integrati.",
-      "Realizziamo soluzioni chiavi in mano capaci di superare i vincoli della produzione di serie, garantendo elevata automazione, ottimizzazione dei flussi e totale affidabilita nel tempo.",
+      "Progettazione e sviluppo di impianti su misura.",
+      "Dall’ analisi preliminare trasformiamo le vostre necessità in progetti concreti e completi.",
     ],
     backgroundImage: "/impianti-speciali-background.png",
     highlights: [
@@ -49,10 +47,13 @@ export const services: AutomaService[] = [
     title: "Isole Robotizzate",
     eyebrow: "Robotica industriale",
     description:
-      "Integrazione di sistemi robotizzati per movimentazione, assemblaggio e picking.",
-    dashboardTitle: "Celle robotiche per processi ripetibili",
-    dashboardDescription:
-      "Definiamo prese, percorsi, asservimenti e interfacce per rendere stabile il processo e ridurre interventi manuali a basso valore.",
+      "Progettazione di integrazioni di sistemi robotizzati.",
+    dashboardTitle: "Isole e celle robotiche per l'efficienza produttiva",
+    dashboardDescription: [
+      "Ingegnerizziamo celle robotiche per automatizzare le lavorazioni ripetitive.",
+      "Dall’ analisi del processo al suo sviluppo.",
+    ],
+    backgroundImage: "/isole-robot.png",
     highlights: [
       "Studio gripper e cinematica di cella",
       "Movimentazione, assemblaggio e picking",
