@@ -48,11 +48,13 @@ export const services: AutomaService[] = [
     eyebrow: "Robotica industriale",
     description:
       "Progettazione di integrazioni di sistemi robotizzati.",
-    dashboardTitle: "Isole e celle robotiche per l'efficienza produttiva",
-    dashboardDescription: [
-      "Ingegnerizziamo celle robotiche per automatizzare le lavorazioni ripetitive.",
-      "Dall’ analisi del processo al suo sviluppo.",
-    ],
+    dashboardTitle: "Work in progress",
+    dashboardDescription: [],
+    // dashboardTitle: "Isole e celle robotiche per l'efficienza produttiva",
+    // dashboardDescription: [
+    //   "Ingegnerizziamo celle robotiche per automatizzare le lavorazioni ripetitive.",
+    //   "Dall’ analisi del processo al suo sviluppo.",
+    // ],
     backgroundImage: "/isole-robot.png",
     highlights: [
       "Studio gripper e cinematica di cella",

@@ -1,48 +1,55 @@
-"use client";
+// import { FormEvent, useState } from "react";
+// import { Paperclip, Send } from "lucide-react";
+import { Send } from "lucide-react";
 
-import { FormEvent, useState } from "react";
-import { Paperclip, Send } from "lucide-react";
+const CONTACT_EMAIL = "info@automaprogetti.com";
+const MAILTO_HREF = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+  "Richiesta consulenza - Descrivi la tua idea",
+)}`;
 
 export function IdeaForm() {
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">(
-    "idle",
-  );
-  const [message, setMessage] = useState("");
-
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setStatus("sending");
-    setMessage("");
-
-    const form = event.currentTarget;
-    const formData = new FormData(form);
-
-    try {
-      const response = await fetch("/api/idea", {
-        method: "POST",
-        body: formData,
-      });
-      const result = (await response.json()) as { message?: string };
-
-      if (!response.ok) {
-        throw new Error(result.message ?? "Invio non riuscito.");
-      }
-
-      form.reset();
-      setStatus("success");
-      setMessage(result.message ?? "Richiesta inviata correttamente.");
-    } catch (error) {
-      setStatus("error");
-      setMessage(
-        error instanceof Error
-          ? error.message
-          : "Si e verificato un errore durante l'invio.",
-      );
-    }
-  }
+  // Invio tramite form temporaneamente disattivato: il bottone apre il client email.
+  // const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">(
+  //   "idle",
+  // );
+  // const [message, setMessage] = useState("");
+  //
+  // async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  //   event.preventDefault();
+  //   setStatus("sending");
+  //   setMessage("");
+  //
+  //   const form = event.currentTarget;
+  //   const formData = new FormData(form);
+  //
+  //   try {
+  //     const response = await fetch("/api/idea", {
+  //       method: "POST",
+  //       body: formData,
+  //     });
+  //     const result = (await response.json()) as { message?: string };
+  //
+  //     if (!response.ok) {
+  //       throw new Error(result.message ?? "Invio non riuscito.");
+  //     }
+  //
+  //     form.reset();
+  //     setStatus("success");
+  //     setMessage(result.message ?? "Richiesta inviata correttamente.");
+  //   } catch (error) {
+  //     setStatus("error");
+  //     setMessage(
+  //       error instanceof Error
+  //         ? error.message
+  //         : "Si e verificato un errore durante l'invio.",
+  //     );
+  //   }
+  // }
 
   return (
-    <form onSubmit={handleSubmit} className="mt-8 grid gap-5">
+    <div className="mt-8 grid gap-5">
+      {/*
+      <form onSubmit={handleSubmit} className="mt-8 grid gap-5">
       <label className="grid gap-2 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
         La tua email
         <input
@@ -77,7 +84,7 @@ export function IdeaForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="inline-flex w-fit cursor-pointer items-center gap-3 rounded-xl bg-primary px-6 py-4 text-sm font-black uppercase tracking-[0.12em] text-primary-foreground shadow-[0_0_28px_rgba(141,255,156,0.52)] transition hover:scale-[1.02] hover:shadow-[0_0_34px_rgba(141,255,156,0.72)] disabled:cursor-not-allowed disabled:opacity-60"
+        className="..."
       >
         {status === "sending" ? "Invio in corso" : "Invia"}
         <Send className="size-5" aria-hidden="true" />
@@ -94,6 +101,16 @@ export function IdeaForm() {
           {message}
         </p>
       ) : null}
-    </form>
+      </form>
+      */}
+
+      <a
+        href={MAILTO_HREF}
+        className="inline-flex w-fit cursor-pointer items-center gap-3 rounded-xl bg-primary px-6 py-4 text-sm font-black uppercase tracking-[0.12em] text-primary-foreground shadow-[0_0_28px_rgba(141,255,156,0.52)] transition hover:scale-[1.02] hover:shadow-[0_0_34px_rgba(141,255,156,0.72)]"
+      >
+        Invia
+        <Send className="size-5" aria-hidden="true" />
+      </a>
+    </div>
   );
 }

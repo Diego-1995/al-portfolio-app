@@ -23,8 +23,9 @@ export default function DescriviIdeaPage() {
           Descrivi la tua idea o il tuo problema
         </h1>
         <p className="mt-5 max-w-3xl text-base leading-7 text-[#d6dfdc] md:text-lg">
-          Carica un documento tecnico, uno schizzo o una specifica e aggiungi
-          una descrizione. Riceveremo tutto via email per valutare la richiesta.
+          Scrivici una mail con la descrizione della tua idea o del problema da
+          risolvere, allegando eventuali documenti tecnici, schizzi o
+          specifiche. Valuteremo la richiesta e ti ricontatteremo.
         </p>
 
         <IdeaForm />
