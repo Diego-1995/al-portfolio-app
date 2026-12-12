@@ -1,27 +1,26 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import type { AutomaService } from "@/components/automa/types";
 import { Brand } from "@/components/automa/brand";
 import { BusinessFooter } from "@/components/automa/business-footer";
 import { ConsultingCta } from "@/components/automa/consulting-cta";
 import { ServiceDashboard } from "@/components/automa/service-dashboard";
+import { home, type Servizio } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
 type HeroPanelProps = {
-  service: AutomaService | null;
+  service: Servizio | null;
 };
 
 export function HeroPanel({ service }: HeroPanelProps) {
   const isHome = service === null;
-  const shouldFillPanel =
-    service?.id === "attrezzature-jigs" || service?.id === "impianti-speciali";
+  const shouldFillPanel = service?.adattamentoImmagine === "riempi";
 
   return (
     <section className="relative flex min-h-screen flex-col overflow-hidden px-5 py-4 md:px-8 md:py-5">
-      {isHome && (
+      {isHome && home.immagine && (
         <Image
-          src="/home.png"
+          src={home.immagine}
           alt="Illustrazione AUTOMA"
           fill
           priority
@@ -34,16 +33,16 @@ export function HeroPanel({ service }: HeroPanelProps) {
         href="/cosa-facciamo"
         className="relative z-10 inline-flex w-fit shrink-0 rounded-2xl border border-white/60 bg-[#192323]/65 px-6 py-3 text-2xl uppercase text-[#b6e9bd] transition hover:border-primary hover:text-primary md:text-3xl"
       >
-        Cosa facciamo
+        {home.bottoneCosaFacciamo}
       </Link>
 
       {isHome && <Brand />}
       <div className="theme-scrollbar relative z-10 mt-2 flex-1 overflow-hidden pb-8 pr-2 md:pb-36 md:pr-4 lg:min-h-0">
-        {service?.backgroundImage && (
+        {service?.immagineSfondo && (
           <div className="pointer-events-none absolute inset-x-0 bottom-32 -top-2.5 z-0 md:bottom-16">
             <Image
-              src={service.backgroundImage}
-              alt={service.title}
+              src={service.immagineSfondo}
+              alt={service.titolo}
               fill
               priority
               unoptimized

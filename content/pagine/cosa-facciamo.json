@@ -1,0 +1,40 @@
+{
+  "immagineSfondo": "/images/background-cosa-facciamo.jpg",
+  "etichetta": "Cosa facciamo",
+  "titolo": "Ingegneria Meccanica: dal concetto alla messa in servizio",
+  "intro": "Offriamo un servizio completo di **progettazione meccanica su misura**, trasformando le vostre idee e specifiche tecniche in soluzioni industriali concrete e pronte per la produzione.",
+  "sottotitolo": "Affianchiamo il cliente passo dopo passo attraverso un workflow strutturato e trasparente.",
+  "outputTitolo": "Output di progetto",
+  "output": [
+    { "etichetta": "CAD", "colore": "#e46f00", "icona": "drafting-compass" },
+    { "etichetta": "PDF", "colore": "#d91b08", "icona": "file-text" },
+    { "etichetta": "STEP", "colore": "#12adc3", "icona": "cuboid" },
+    { "etichetta": "DWG", "colore": "#8d4079", "icona": "drafting-compass" },
+    { "etichetta": "XLSX", "colore": "#27c94f", "icona": "file-spreadsheet" },
+    { "etichetta": "DOCX", "colore": "#4d99ed", "icona": "file-text" },
+    { "etichetta": "TXT", "colore": "#b8b8b8", "icona": "file-type" },
+    { "etichetta": "BOM", "colore": "#e5b400", "icona": "clipboard-list" }
+  ],
+  "fasi": [
+    {
+      "titolo": "Studio di Fattibilita",
+      "descrizione": "Analisi preliminare e valutazione delle soluzioni per garantire la riuscita del progetto."
+    },
+    {
+      "titolo": "Progettazione e Modellazione 3D",
+      "descrizione": "Sviluppo del gruppo meccanico o dell'impianto speciale secondo le vostre specifiche richieste."
+    },
+    {
+      "titolo": "Messa in Tavola e Documentazione",
+      "descrizione": "Redazione di disegni costruttivi bidimensionali di dettaglio con tolleranze geometriche e dimensionali precise."
+    },
+    {
+      "titolo": "Distinta Base (---)",
+      "descrizione": "Creazione di distinte componenti accurate per ottimizzare gli acquisti e la gestione della produzione."
+    },
+    {
+      "titolo": "Project Management e Supporto al Fornitore",
+      "descrizione": "Seguiamo direttamente tutte le fasi della costruzione e del montaggio, risolvendo ogni criticita fino al collaudo finale."
+    }
+  ]
+}

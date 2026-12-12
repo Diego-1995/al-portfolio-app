@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist_Mono } from "next/font/google";
+import { generale } from "@/lib/content";
 import "./globals.css";
 
 const geistMono = Geist_Mono({
@@ -8,8 +9,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AUTOMA | Ingegneria delle idee",
-  description: "Progettazione meccanica e automazione industriale su misura.",
+  title: generale.titoloSito,
+  description: generale.descrizioneSito,
 };
 
 export default function RootLayout({

@@ -1,4 +1,4 @@
-import { services } from "@/components/automa/services-data";
+import { home, servizi } from "@/lib/content";
 import { ServiceCard } from "@/components/automa/service-card";
 import { Button } from "@/components/ui/button";
 
@@ -18,11 +18,11 @@ export function ServicesSidebar({
         onClick={() => onSelectService(null)}
         className="mb-5 h-11 w-full shrink-0 cursor-pointer rounded-[7px] border-primary/70 bg-transparent text-xs uppercase tracking-[0.18em] text-[var(--automa-green-soft)] shadow-none hover:bg-primary/10 hover:text-primary"
       >
-        Scopri i nostri progetti
+        {home.bottoneProgetti}
       </Button>
 
       <div className="grid gap-4 sm:grid-cols-3 lg:min-h-0 lg:flex-1 lg:grid-cols-1 lg:grid-rows-3">
-        {services.map((service) => (
+        {servizi.map((service) => (
           <ServiceCard
             key={service.id}
             service={service}

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { services } from "@/components/automa/services-data";
+import { servizi as services } from "@/lib/content";
 import { HeroPanel } from "@/components/automa/hero-panel";
 import { ServicesSidebar } from "@/components/automa/services-sidebar";
 

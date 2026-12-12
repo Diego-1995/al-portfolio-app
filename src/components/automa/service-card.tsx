@@ -1,8 +1,8 @@
-import type { AutomaService } from "@/components/automa/types";
+import { Icona, type Servizio } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
 type ServiceCardProps = {
-  service: AutomaService;
+  service: Servizio;
   isSelected: boolean;
   onSelect: () => void;
 };
@@ -12,8 +12,6 @@ export function ServiceCard({
   isSelected,
   onSelect,
 }: ServiceCardProps) {
-  const Icon = service.icon;
-
   return (
     <button
       type="button"
@@ -25,12 +23,12 @@ export function ServiceCard({
           "border-[#beffaf]/95 bg-primary/15 shadow-[0_0_34px_rgba(143,255,158,0.8),inset_0_0_24px_rgba(143,255,158,0.24)]",
       )}
     >
-      <Icon className="mx-auto mb-3 size-8 text-primary drop-shadow-[0_0_14px_rgba(95,255,140,0.9)] transition group-hover:scale-110 md:mb-4 md:size-10" />
+      <Icona nome={service.icona} className="mx-auto mb-3 size-8 text-primary drop-shadow-[0_0_14px_rgba(95,255,140,0.9)] transition group-hover:scale-110 md:mb-4 md:size-10" />
       <h2 className="mb-2 text-lg font-medium text-white md:text-xl">
-        {service.title}
+        {service.titolo}
       </h2>
       <p className="text-xs leading-relaxed text-[#d6dfdc] md:text-sm">
-        {service.description}
+        {service.descrizione}
       </p>
     </button>
   );

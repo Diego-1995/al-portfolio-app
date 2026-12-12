@@ -2,10 +2,7 @@
 // import { Paperclip, Send } from "lucide-react";
 import { Send } from "lucide-react";
 
-const CONTACT_EMAIL = "info@automaprogetti.com";
-const MAILTO_HREF = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-  "Richiesta consulenza - Descrivi la tua idea",
-)}`;
+import { descriviIdea, mailtoHref } from "@/lib/content";
 
 export function IdeaForm() {
   // Invio tramite form temporaneamente disattivato: il bottone apre il client email.
@@ -105,10 +102,10 @@ export function IdeaForm() {
       */}
 
       <a
-        href={MAILTO_HREF}
+        href={mailtoHref(descriviIdea.oggettoEmail)}
         className="inline-flex w-fit cursor-pointer items-center gap-3 rounded-xl bg-primary px-6 py-4 text-sm font-black uppercase tracking-[0.12em] text-primary-foreground shadow-[0_0_28px_rgba(141,255,156,0.52)] transition hover:scale-[1.02] hover:shadow-[0_0_34px_rgba(141,255,156,0.72)]"
       >
-        Invia
+        {descriviIdea.bottone}
         <Send className="size-5" aria-hidden="true" />
       </a>
     </div>

@@ -1,0 +1,12 @@
+{
+  "ordine": 1,
+  "titolo": "Attrezzature e componenti",
+  "descrizione": "Progettazione di attrezzature e componenti speciali",
+  "icona": "wrench",
+  "dettaglioTitolo": "Progettazione su misura: dall’idea allo sviluppo.",
+  "dettaglioParagrafi": [
+    "Sviluppiamo particolari meccanici e attrezzature dedicate basandoci sulle specifiche del cliente. Partendo dalle vostre esigenze, trasformiamo ogni idea in una soluzione."
+  ],
+  "immagineSfondo": "/images/attrezzature-background.png",
+  "adattamentoImmagine": "riempi"
+}

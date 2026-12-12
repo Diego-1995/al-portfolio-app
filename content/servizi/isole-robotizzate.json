@@ -1,0 +1,10 @@
+{
+  "ordine": 3,
+  "titolo": "Isole Robotizzate",
+  "descrizione": "Progettazione di integrazioni di sistemi robotizzati.",
+  "icona": "bot",
+  "dettaglioTitolo": "Work in progress",
+  "dettaglioParagrafi": [],
+  "immagineSfondo": "/images/isole-robot.png",
+  "adattamentoImmagine": "contieni"
+}

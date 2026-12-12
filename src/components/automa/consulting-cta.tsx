@@ -1,11 +1,16 @@
+import { Fragment } from "react";
 import { Camera } from "lucide-react";
 import Link from "next/link";
 
+import { home } from "@/lib/content";
+
 export function ConsultingCta() {
+  const righe = (home.ctaTesto ?? "").split("\n");
+
   return (
     <div className="relative z-20 mx-auto mt-8 max-w-sm text-center md:absolute md:bottom-24 md:right-14 md:mt-0">
       <p className="mb-2 text-2xl font-bold lowercase text-[#c9f4cb] drop-shadow-[0_0_15px_rgba(95,255,140,0.9)]">
-        consulenza gratuita
+        {home.ctaEtichetta}
       </p>
       <Link
         href="/descrivi-idea"
@@ -13,8 +18,12 @@ export function ConsultingCta() {
       >
         <Camera className="size-10 shrink-0" />
         <span>
-          descrivi la tua idea
-          <br />o il tuo problema
+          {righe.map((riga, index) => (
+            <Fragment key={index}>
+              {index > 0 && <br />}
+              {riga}
+            </Fragment>
+          ))}
         </span>
       </Link>
     </div>

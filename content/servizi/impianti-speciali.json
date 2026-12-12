@@ -1,0 +1,13 @@
+{
+  "ordine": 2,
+  "titolo": "Impianti speciali",
+  "descrizione": "Progettazione di macchinari e sistemi automatici su misura.",
+  "icona": "cog",
+  "dettaglioTitolo": "Impianti speciali su misura per sfide complesse",
+  "dettaglioParagrafi": [
+    "Progettazione e sviluppo di impianti su misura.",
+    "Dall’ analisi preliminare trasformiamo le vostre necessità in progetti concreti e completi."
+  ],
+  "immagineSfondo": "/images/impianti-speciali-background.png",
+  "adattamentoImmagine": "riempi"
+}
